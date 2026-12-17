@@ -1,4 +1,4 @@
-# ¡Hola! Soy Jefferson 👋
+# ¡Hola! Soy Jefferson Hernando 👋
 
 Ingeniero de Software con más de 3 años de experiencia en marketing digital: campañas de Meta Ads, gestión de redes sociales y análisis de métricas. Estoy construyendo mi camino en la intersección entre **marketing y tecnología**.
 
