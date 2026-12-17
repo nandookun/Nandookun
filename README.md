@@ -37,7 +37,4 @@ Ingeniero de Software con más de 3 años de experiencia en marketing digital: c
 Un cargo de **marketing digital con enfoque tecnológico**: campañas, contenido y análisis de datos, aplicando lo que aprendí de programación y herramientas de IA.
 
 📫 Contacto
-LinkedIn: [ENLACE A TU LINKEDIN](https://www.linkedin.com/in/nandookun/)
-## 📫 Contacto
-
-- LinkedIn: [ENLACE A TU LINKEDIN](ENLACE)
+LinkedIn: [https://www.linkedin.com/in/nandookun/]
